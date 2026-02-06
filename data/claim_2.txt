@@ -1,0 +1,7 @@
+
+Policyholder Name: Sarah Williams
+Date: 2025-01-12
+Location: Manchester
+Description: Vehicle damaged in parking.
+Claim Type: property
+Estimated Damage: 18000

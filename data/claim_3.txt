@@ -1,0 +1,8 @@
+
+Policy Number: POL3003
+Policyholder Name: Michael Brown
+Date: 2025-01-15
+Location: Birmingham
+Description: Accident appears staged and fraudulent.
+Claim Type: property
+Estimated Damage: 45000

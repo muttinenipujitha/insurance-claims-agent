@@ -1,0 +1,9 @@
+
+Policy Number: POL1001
+Policyholder Name: John Smith
+Date: 2025-01-10
+Time: 10:30 AM
+Location: London
+Description: Minor rear-end collision.
+Claim Type: property
+Estimated Damage: 12000

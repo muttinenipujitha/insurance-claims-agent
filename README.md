@@ -130,12 +130,40 @@ Default fallback when none of the above conditions apply.
 📦 Sample Output
 ----------------
 
-`   {    "extractedFields": {      "policyNumber": "POL1001",      "policyholderName": "John Smith",      "date": "2025-01-10",      "time": "10:30 AM",      "location": "London",      "description": "Minor rear-end collision.",      "claimType": "property",      "estimatedDamage": 12000    },    "missingFields": [],    "recommendedRoute": "Fast-track",    "reasoning": "Low estimated damage."  }   `
+`  
+{
+  "extractedFields": {
+    "policyNumber": "POL1001",
+    "policyholderName": "John Smith",
+    "date": "2025-01-10",
+    "time": "10:30 AM",
+    "location": "London",
+    "description": "Minor rear-end collision.",
+    "claimType": "property",
+    "estimatedDamage": 12000
+  },
+  "missingFields": [],
+  "recommendedRoute": "Fast-track",
+  "reasoning": "Low estimated damage."
+}
+`
 
 📁 Project Structure
 --------------------
 
-`   insurance-claims-agent/  ├── main.py               # Main application logic  ├── requirements.txt      # Python dependencies  ├── .env                  # API keys (excluded from git)  ├── .gitignore            # Git ignore rules  ├── README.md             # Project documentation  └── data/                 # Input FNOL documents      ├── claim_1.txt      ├── claim_2.txt      └── claim_3.txt   `
+`  
+insurance-claims-agent/
+├── main.py               # Main application logic
+├── requirements.txt      # Python dependencies
+├── .env                  # API keys (excluded from git)
+├── .gitignore            # Git ignore rules
+├── README.md             # Project documentation
+└── data/                 # Input FNOL documents
+    ├── claim_1.txt
+    ├── claim_2.txt
+    └── claim_3.txt
+
+`
 
 🧰 Tech Stack
 -------------

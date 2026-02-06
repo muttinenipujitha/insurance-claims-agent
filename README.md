@@ -52,17 +52,17 @@ This project is intentionally kept **simple, readable, and maintainable**, align
 
 ### 1\. Clone the repository
 
-Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQLGroovyHTMLJavaJavaScriptJSONJSXKotlinLaTeXLessLuaMakefileMarkdownMATLABMarkupObjective-CPerlPHPPowerShell.propertiesProtocol BuffersPythonRRubySass (Sass)Sass (Scss)SchemeSQLShellSwiftSVGTSXTypeScriptWebAssemblyYAMLXML`   git clone   cd insurance-claims-agent   `
+`   git clone   cd insurance-claims-agent   `
 
 ### 2\. Install dependencies
 
-Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQLGroovyHTMLJavaJavaScriptJSONJSXKotlinLaTeXLessLuaMakefileMarkdownMATLABMarkupObjective-CPerlPHPPowerShell.propertiesProtocol BuffersPythonRRubySass (Sass)Sass (Scss)SchemeSQLShellSwiftSVGTSXTypeScriptWebAssemblyYAMLXML`   pip install -r requirements.txt   `
+`   pip install -r requirements.txt   `
 
 ### 3\. Set up environment variables
 
 Create a .env file in the project root:
 
-Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQLGroovyHTMLJavaJavaScriptJSONJSXKotlinLaTeXLessLuaMakefileMarkdownMATLABMarkupObjective-CPerlPHPPowerShell.propertiesProtocol BuffersPythonRRubySass (Sass)Sass (Scss)SchemeSQLShellSwiftSVGTSXTypeScriptWebAssemblyYAMLXML`   GROQ_API_KEY=gsk_your_api_key_here   `
+`   GROQ_API_KEY=gsk_your_api_key_here   `
 
 ⚠️ **Do not commit .env to version control**
 
@@ -74,7 +74,7 @@ Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQL
 2.  Run the agent:
     
 
-Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQLGroovyHTMLJavaJavaScriptJSONJSXKotlinLaTeXLessLuaMakefileMarkdownMATLABMarkupObjective-CPerlPHPPowerShell.propertiesProtocol BuffersPythonRRubySass (Sass)Sass (Scss)SchemeSQLShellSwiftSVGTSXTypeScriptWebAssemblyYAMLXML`   python main.py   `
+`   python main.py   `
 
 The agent processes each file and prints a structured JSON result to the console.
 
@@ -130,12 +130,12 @@ Default fallback when none of the above conditions apply.
 📦 Sample Output
 ----------------
 
-Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQLGroovyHTMLJavaJavaScriptJSONJSXKotlinLaTeXLessLuaMakefileMarkdownMATLABMarkupObjective-CPerlPHPPowerShell.propertiesProtocol BuffersPythonRRubySass (Sass)Sass (Scss)SchemeSQLShellSwiftSVGTSXTypeScriptWebAssemblyYAMLXML`   {    "extractedFields": {      "policyNumber": "POL1001",      "policyholderName": "John Smith",      "date": "2025-01-10",      "time": "10:30 AM",      "location": "London",      "description": "Minor rear-end collision.",      "claimType": "property",      "estimatedDamage": 12000    },    "missingFields": [],    "recommendedRoute": "Fast-track",    "reasoning": "Low estimated damage."  }   `
+`   {    "extractedFields": {      "policyNumber": "POL1001",      "policyholderName": "John Smith",      "date": "2025-01-10",      "time": "10:30 AM",      "location": "London",      "description": "Minor rear-end collision.",      "claimType": "property",      "estimatedDamage": 12000    },    "missingFields": [],    "recommendedRoute": "Fast-track",    "reasoning": "Low estimated damage."  }   `
 
 📁 Project Structure
 --------------------
 
-Plain textANTLR4BashCC#CSSCoffeeScriptCMakeDartDjangoDockerEJSErlangGitGoGraphQLGroovyHTMLJavaJavaScriptJSONJSXKotlinLaTeXLessLuaMakefileMarkdownMATLABMarkupObjective-CPerlPHPPowerShell.propertiesProtocol BuffersPythonRRubySass (Sass)Sass (Scss)SchemeSQLShellSwiftSVGTSXTypeScriptWebAssemblyYAMLXML`   insurance-claims-agent/  ├── main.py               # Main application logic  ├── requirements.txt      # Python dependencies  ├── .env                  # API keys (excluded from git)  ├── .gitignore            # Git ignore rules  ├── README.md             # Project documentation  └── data/                 # Input FNOL documents      ├── claim_1.txt      ├── claim_2.txt      └── claim_3.txt   `
+`   insurance-claims-agent/  ├── main.py               # Main application logic  ├── requirements.txt      # Python dependencies  ├── .env                  # API keys (excluded from git)  ├── .gitignore            # Git ignore rules  ├── README.md             # Project documentation  └── data/                 # Input FNOL documents      ├── claim_1.txt      ├── claim_2.txt      └── claim_3.txt   `
 
 🧰 Tech Stack
 -------------

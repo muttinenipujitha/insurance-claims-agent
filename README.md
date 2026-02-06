@@ -130,7 +130,7 @@ Default fallback when none of the above conditions apply.
 📦 Sample Output
 ----------------
 
-`  
+```  
 {
   "extractedFields": {
     "policyNumber": "POL1001",
@@ -146,12 +146,12 @@ Default fallback when none of the above conditions apply.
   "recommendedRoute": "Fast-track",
   "reasoning": "Low estimated damage."
 }
-`
+```
 
 📁 Project Structure
 --------------------
 
-`  
+``` 
 insurance-claims-agent/
 ├── main.py               # Main application logic
 ├── requirements.txt      # Python dependencies
@@ -163,7 +163,7 @@ insurance-claims-agent/
     ├── claim_2.txt
     └── claim_3.txt
 
-`
+```
 
 🧰 Tech Stack
 -------------
